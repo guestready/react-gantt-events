@@ -254,7 +254,7 @@ export function getGroupedItems(items, groupOrders) {
   // Initialize with result object for each group
   for (let i = 0; i < keys.length; i++) {
     const groupOrder = groupOrders[keys[i]]
-    groupedItems[i] = {
+    groupedItems[groupOrder.index] = {
       index: groupOrder.index,
       group: groupOrder.group,
       items: []
